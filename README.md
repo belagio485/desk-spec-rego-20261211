@@ -6,6 +6,10 @@
 
 Rego in JavaScript desk round: Friday 11 December 2026. This entry joins the round with one DESK.json naming the spec-rego campaign; the leaves of the design are built on the campaign's desk, checked on hidden cases against OPA v1.23.0.
 
+## The desk
+
+The entry carries no work. Leaves of the spec-rego design are built on the desk, one leaf (or one leaf group) per submission, starting with leaf group G01 — the pipeline — the only work the desk can take until it lands.
+
 ## Run it
 
 ```sh
